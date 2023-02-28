@@ -1,5 +1,12 @@
 Собрать LUA 5.4.4 без зависимости **libgcc_s_dw2-1.dll** 
 
+порой помогает:  
+````
+$ cat /etc/profile
+export CC="gcc -static-libgcc -static-libstdc++"
+export PKG_CONFIG_PATH=/lib/pkgconfig
+````
+
 lua-5.4.4\Makefile   
 ````
 PLAT= mingw  
