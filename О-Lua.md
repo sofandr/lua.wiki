@@ -27,7 +27,11 @@ gcc version 8.1.0 (i686-win32-dwarf-rev0, Built by MinGW-W64 project)
 Проверяем на зависимость  
 
 ````
-objdump.exe -p lua54.dll | grep.exe dll                                                                                                                                                                                    lua54.dll:     file format pei-i386                                                                                                                                                                                                                                                               DLL Name: libgcc_s_dw2-1.dll                                                                                                                                                                                                                                                              DLL Name: KERNEL32.dll                                                                                                                                                                                                                                                                    DLL Name: msvcrt.dll                                   
+objdump.exe -p lua54.dll | grep.exe dll  
+lua54.dll:     file format pei-i386  
+DLL Name: libgcc_s_dw2-1.dll  
+DLL Name: KERNEL32.dll  
+DLL Name: msvcrt.dll  
 ````
 
 компилем без зависимости от libgcc_s_dw2-1.dll
@@ -42,9 +46,14 @@ $ make "LUAC_T=luac.exe" luac.exe
 
 Проверим зависимость: 
 ````
-objdump.exe -p lua54.dll | grep.exe dll                                                                                                                                                                                 lua54.dll:     file format pei-i386                                                                                                                                                                                                                                                               DLL Name: KERNEL32.dll                                                                                                                                                                                                                                                                    DLL Name: msvcrt.dll                                                                                                                                                                                                                                                              Name                            0004a622 lua54.dll 
+objdump.exe -p lua54.dll | grep.exe dll
+lua54.dll:     file format pei-i386
+DLL Name: KERNEL32.dll
+DLL Name: msvcrt.dll
 
-objdump.exe -p luac.exe | Dgrep.exe dll                                                                                                                                                                                          DLL Name: KERNEL32.dll                                                                                                                                                                                                                                                                    DLL Name: msvcrt.dll 
+objdump.exe -p luac.exe | grep.exe dll
+DLL Name: KERNEL32.dll
+DLL Name: msvcrt.dll
 ````
 
 Зависимостей нет.
