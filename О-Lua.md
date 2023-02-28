@@ -1,8 +1,10 @@
-git под windows скачать через прокси
-через прокси клонировать
+git под windows скачать через прокси  
+
+````
 $ export https_proxy=http://ip_proxy:port
 git config http.sslVerify false
 git config --global http.sslbackend schannel 
+````
 
 
 
