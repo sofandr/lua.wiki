@@ -1,3 +1,11 @@
+git под windows скачать через прокси
+через прокси клонировать
+$ export https_proxy=http://ip_proxy:port
+git config http.sslVerify false
+git config --global http.sslbackend schannel 
+
+
+
 Собрать LUA 5.4.4 без зависимости **libgcc_s_dw2-1.dll** 
 
 порой помогает:  
